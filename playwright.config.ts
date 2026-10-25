@@ -33,7 +33,7 @@ export default defineConfig({
     trace: 'retain-on-failure',
     screenshot: 'on',
     video: 'on',
-    headless:false,   
+    headless: true,   
   },
 
   /* Configure projects for major browsers */
